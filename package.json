@@ -1,0 +1,24 @@
+{
+  "name": "integration-testing-calculator",
+  "version": "1.0.0",
+  "description": "Multi-page calculator web app with integration tests and CI",
+  "main": "Scripts/custom.js",
+  "scripts": {
+    "test": "jest",
+    "test:unit": "jest Tests/basic.test.js Tests/advanced.test.js Tests/custom.test.js",
+    "test:integration": "jest Tests/integration.test.js Tests/driver.test.js"
+  },
+  "jest": {
+    "collectCoverage": true,
+    "coverageReporters": [
+      "lcov",
+      "text"
+    ],
+    "coverageDirectory": "./coverage"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
