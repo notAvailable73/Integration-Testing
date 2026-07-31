@@ -5,8 +5,8 @@
   "main": "Scripts/custom.js",
   "scripts": {
     "test": "jest",
-    "test:unit": "jest Tests/basic.test.js Tests/advanced.test.js Tests/custom.test.js",
-    "test:integration": "jest Tests/integration.test.js Tests/driver.test.js"
+    "unittest": "jest Tests/basic.test.js Tests/advanced.test.js Tests/custom.test.js",
+    "integrationtest": "jest Tests/integration.test.js Tests/driver.test.js"
   },
   "jest": {
     "collectCoverage": true,
