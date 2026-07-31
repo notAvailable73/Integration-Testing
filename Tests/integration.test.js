@@ -40,7 +40,7 @@ describe('Integration Tests', () => {
         const items = [{ price: 10, quantity: 4 }];
         const subtotal = custom.calculateSubtotal(items);
 
-        expect(subtotal).toBe(41);
+        expect(subtotal).toBe(40);
         expect(multiplySpy).toHaveBeenCalledWith(10, 4);
         expect(addSpy).toHaveBeenCalled();
 
