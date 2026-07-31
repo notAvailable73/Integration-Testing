@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Advanced Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <nav class="topnav">
+        <a class="brand" href="index.html">Calculator Suite</a>
+        <div class="links">
+            <a href="basic.html">Basic</a>
+            <a href="advanced.html">Advanced</a>
+            <a href="custom.html">Custom</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="card">
+            <h1>Advanced Calculator</h1>
+
+            <div class="field">
+                <label for="a">Value A</label>
+                <input type="number" id="a" value="2" />
+            </div>
+            <div class="field">
+                <label for="b">Value B</label>
+                <input type="number" id="b" value="3" />
+            </div>
+
+            <div class="btn-row">
+                <button id="btn-pow">A to the power B</button>
+                <button id="btn-modulo">A modulo B</button>
+            </div>
+
+            <div id="result" class="result" hidden></div>
+
+            <a class="back-link" href="index.html">&larr; Back to Home</a>
+        </div>
+    </main>
+
+    <script src="Scripts/advanced.js"></script>
+    <script src="Scripts/ui-advanced.js"></script>
+</body>
+</html>
